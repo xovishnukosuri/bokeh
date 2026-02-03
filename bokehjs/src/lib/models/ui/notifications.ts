@@ -1,6 +1,7 @@
 import {UIElement, UIElementView} from "./ui_element"
 import type * as p from "core/properties"
-import {dom_ready, span, div, InlineStyleSheet} from "core/dom"
+import {dom_ready, span, div} from "core/dom"
+import {StaticStyleSheet} from "core/stylesheets"
 import {Signal} from "core/signaling"
 
 import * as base_css from "styles/base.css"
@@ -12,10 +13,10 @@ export const notifications_el: HTMLElement = (() => {
   const el = div()
   const shadow_el = el.attachShadow({mode: "open"})
   shadow_el.adoptedStyleSheets = [
-    new InlineStyleSheet(base_css.default).native,
-    new InlineStyleSheet(icons_css.default).native,
-    new InlineStyleSheet(buttons_css.default).native,
-    new InlineStyleSheet(notifications_css.default).native,
+    new StaticStyleSheet(base_css.default).native,
+    new StaticStyleSheet(icons_css.default).native,
+    new StaticStyleSheet(buttons_css.default).native,
+    new StaticStyleSheet(notifications_css.default).native,
   ]
   const entries_el = div({class: "entries"})
   shadow_el.append(entries_el)
