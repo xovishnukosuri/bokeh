@@ -1,0 +1,8 @@
+.. _release-3-10-0:
+
+3.10.0
+======
+
+Bokeh version ``3.10.0`` (April 2026) is a minor milestone of Bokeh project.
+
+* Redesigned views' internals and components to use virtual DOM (:bokeh-pull:`14829`)
